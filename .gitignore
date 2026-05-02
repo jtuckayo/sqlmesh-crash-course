@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+
+# SQLMesh runtime artifacts
+db.db
+db.db.wal
+logs/
+.cache/
